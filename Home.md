@@ -1,6 +1,1 @@
-Welcome to the REasy wiki!
-
-
-Features of the editor will be documented here.
-
-You can also find documentation and tutorials for specific games. 
+REasy wiki: https://github.com/seifhassine/REasy-Wiki/tree/main
